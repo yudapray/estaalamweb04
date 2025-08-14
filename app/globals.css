@@ -1,0 +1,7 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+.section-accent{background-image:radial-gradient(24rem 12rem at 90% 0%,rgba(47,107,47,.06),transparent),radial-gradient(24rem 12rem at 10% 100%,rgba(122,74,24,.06),transparent)}
